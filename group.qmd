@@ -1,5 +1,6 @@
 ---
-title: "Lab"
+title: "Machine Intelligence and Society Lab"
+subtitle: "Advancing the scientific and engineering foundations of machine intelligence to enable AI systems that are capable, safe, and beneficial to society."
 ---
 
 ::: {.home-section}
@@ -44,11 +45,11 @@ title: "Lab"
 
 ::: {.recruit-banner}
 
-I am recruiting PhD students and postdocs for Fall 2027 at UIUC [ECE](https://ece.illinois.edu/) (Due 01/15)/[CS](https://siebelschool.illinois.edu/) (Due 12/01)!
+I am recruiting PhD students and postdocs for Fall 2027 at UIUC [ECE](https://ece.illinois.edu/) (Due 01/15)/[CS](https://siebelschool.illinois.edu/) (Due 12/15)!
 
 :::
 
-**Prospective PhD Student:** Please apply through [ECE](https://ece.illinois.edu/) (Due 01/15)/[CS](https://siebelschool.illinois.edu/) (Due 12/01), indicate your interest in working with me, and describe how your research interests align with my work in your application materials. <span class="joining-note">Emailing me does not materially increase your chances of admission, and for fairness I cannot comment on individual applications or admissions likelihood. Due to volume, I am generally unable to respond to emails before you are admitted. Once you are admitted, please start your subject line with **`[Admitted PhD Student]`**. If there is a specific reason you need to email me anyway, please start your subject line with [Prospective PhD Student]; I am unlikely to see emails without it. Please do not use AI to generate your message.</span>
+**Prospective PhD Student:** Please apply through [ECE](https://ece.illinois.edu/) (Due 01/15)/[CS](https://siebelschool.illinois.edu/) (Due 12/15), indicate your interest in working with me, and describe how your research interests align with my work in your application materials. <span class="joining-note">Emailing me does not materially increase your chances of admission, and for fairness I cannot comment on individual applications or admissions likelihood. Due to volume, I am generally unable to respond to emails before you are admitted. Once you are admitted, please start your subject line with **`[Admitted PhD Student]`**. If there is a specific reason you need to email me anyway, please start your subject line with [Prospective PhD Student]; I am unlikely to see emails without it. Please do not use AI to generate your message.</span>
 
 **Prospective Postdoc:** Please email me directly with a CV and contact information for three references. Please start your subject line with **`[Prospective Postdoc]`**; I am unlikely to see emails without it. Please do not use AI to generate your message.
 
@@ -88,13 +89,14 @@ Learn more about:
 
 ::: {.home-section}
 
-## Selected Research Advisees
+## Selected Research Advisees and Close Student Collaborators<sup>&dagger;</sup>
 
 ### Current
 
 ```{=html}
 <ul class="honor-list">
   <li><a href="https://www.awadieng.me/" target="_blank" rel="noopener">Awa Dieng</a>: Ph.D. Student @ MIT (2025&ndash;Present)</li>
+  <li><sup>&dagger;</sup><a href="https://andrefcruz.github.io/" target="_blank" rel="noopener">Andr&eacute; F. Cruz</a>: Ph.D. Student @ Max Planck Institute for Intelligent Systems (2026&ndash;Present)</li>
 </ul>
 ```
 
@@ -103,15 +105,17 @@ Learn more about:
 ```{=html}
 <ul class="honor-list">
   <li><a href="https://abinithago.github.io/" target="_blank" rel="noopener">Abinitha Gourabathina</a>: Ph.D. Student @ MIT (2025&ndash;26)</li>
-  <li><a href="https://lenastempfle.github.io/lenastempfle/" target="_blank" rel="noopener">Lena Stempfle</a>: Visiting Ph.D. Student @ MIT (2024&ndash;25) &rarr; Postdoc, MIT</li>
-  <li><a href="https://www.linkedin.com/in/lucia-huo" target="_blank" rel="noopener">Lucia Huo</a>: Master&rsquo;s Student @ MIT (2024&ndash;25)</li>
-  <li><a href="https://www.linkedin.com/in/odahleh" target="_blank" rel="noopener">Omar Dahleh</a>: MEng @ MIT (2024&ndash;25) &rarr; Software Engineer, Lumos</li>
+  <li><sup>&dagger;</sup><a href="https://haoran.ca/" target="_blank" rel="noopener">Haoran Zhang</a>: Ph.D. Student @ MIT (2024&ndash;26) <span class="advisee-arrow">&rarr; Postdoc, Stanford</span></li>
+  <li><sup>&dagger;</sup><a href="https://scholar.google.com/citations?user=mD1JjD0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Nicole Chiou</a>: Ph.D. Student @ Stanford (2024&ndash;25)</li>
+  <li><a href="https://lenastempfle.github.io/lenastempfle/" target="_blank" rel="noopener">Lena Stempfle</a>: Visiting Ph.D. Student @ MIT (2024&ndash;25) <span class="advisee-arrow">&rarr; Postdoc, MIT</span></li>
+  <li><a href="https://luciahuo.com/" target="_blank" rel="noopener">Lucia Huo</a>: Master&rsquo;s Student @ MIT (2024&ndash;25) <span class="advisee-arrow">&rarr; Researcher, Research Foundation of CUNY</span></li>
+  <li><a href="https://www.linkedin.com/in/odahleh" target="_blank" rel="noopener">Omar Dahleh</a>: MEng @ MIT (2024&ndash;25) <span class="advisee-arrow">&rarr; Software Engineer, Lumos</span></li>
   <li><a href="https://www.linkedin.com/in/sahalahmed" target="_blank" rel="noopener">Sahal Ahmed</a>: Undergrad UROP @ MIT (2024&ndash;25)</li>
   <li><a href="https://www.linkedin.com/in/shinyweng/" target="_blank" rel="noopener">Shiny Weng</a>: M.S. @ Stanford (2024&ndash;25)</li>
   <li><a href="https://www.broadinstitute.org/bios/vivien-jiang" target="_blank" rel="noopener">Vivien Jiang</a>: BSRP @ the Broad Institute of MIT and Harvard (summer 2025)</li>
-  <li><a href="https://uzmahamid.netlify.app/" target="_blank" rel="noopener">Uzma Hamid</a>: Undergrad LINXS @ Stanford University (summer 2024) &rarr; MS in CS @ Stanford</li>
-  <li><a href="https://www.linkedin.com/in/vikram-duvvur" target="_blank" rel="noopener">Vikram Duvvur</a>: Undergrad @ UIUC (2021&ndash;22) &rarr; MS in Machine Learning @ CMU</li>
-  <li><a href="https://www.linkedin.com/in/elsayeaa" target="_blank" rel="noopener">Ahmed Elsayed</a>: Undergrad DREU @ UIUC (summer 2021) &rarr; Software Engineer, Microsoft</li>
+  <li><a href="https://uzmahamid.netlify.app/" target="_blank" rel="noopener">Uzma Hamid</a>: Undergrad LINXS @ Stanford University (summer 2024) <span class="advisee-arrow">&rarr; MS in CS @ Stanford University</span></li>
+  <li><a href="https://www.linkedin.com/in/vikram-duvvur" target="_blank" rel="noopener">Vikram Duvvur</a>: Undergrad @ UIUC (2021&ndash;22) <span class="advisee-arrow">&rarr; MS in Machine Learning @ CMU</span></li>
+  <li><a href="https://www.linkedin.com/in/elsayeaa" target="_blank" rel="noopener">Ahmed Elsayed</a>: Undergrad DREU @ UIUC (summer 2021) <span class="advisee-arrow">&rarr; Software Engineer, Microsoft</span></li>
 </ul>
 ```
 

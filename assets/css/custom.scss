@@ -2850,6 +2850,20 @@ a {
     margin-bottom: 0;
     line-height: 1.15;
   }
+
+  .subtitle {
+    font-family: $headings-font-family;
+    font-size: 1.15rem;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.45;
+    color: $accent-warm;
+    margin: 0.4rem 0 0;
+  }
+}
+
+.advisee-arrow {
+  color: $accent;
 }
 
 // ── Writing page ────────────────────────────────────────────────────────────
