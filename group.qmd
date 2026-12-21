@@ -1,6 +1,6 @@
 ---
 title: "Lab"
-subtitle: "Advancing the scientific and engineering foundations of machine intelligence to enable AI systems that are capable, safe, and beneficial to society."
+subtitle: "Advancing the scientific and engineering foundations of machine intelligence that is capable, safe, and beneficial to society."
 ---
 
 ::: {.home-section}
