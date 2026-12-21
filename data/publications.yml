@@ -29,7 +29,6 @@
   title: "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation"
   authors: "Olawale Elijah Salaudeen, Florian E. Dorner, Tom Sühr, Sang T. Truong, Haoran Zhang, Patrick G. Bissett, James Fox, Marzyeh Ghassemi, Thomas Hartvigsen, Peter Hase, Augustin Kelava, Suhas Mahesh, Margaret Mitchell, Jamelle Watson-Daniels, Sanmi Koyejo, Angelina Wang"
   venue: "NeurIPS 2026"
-  note: "to appear"
   year: 2026
   status: published
   featured: true
@@ -48,7 +47,7 @@
       author={Salaudeen, Olawale Elijah and Dorner, Florian E. and S{\"u}hr, Tom and Truong, Sang T. and Zhang, Haoran and Bissett, Patrick G. and Fox, James and Ghassemi, Marzyeh and Hartvigsen, Thomas and Hase, Peter and Kelava, Augustin and Mahesh, Suhas and Mitchell, Margaret and Watson-Daniels, Jamelle and Koyejo, Sanmi and Wang, Angelina},
       booktitle={Advances in Neural Information Processing Systems},
       year={2026},
-      note={Evaluations and Datasets Track, to appear},
+      note={Evaluations and Datasets Track},
       url={https://openreview.net/pdf/6ee8c5903e92842e3761fb5c12b7da6caf9113c4.pdf}
     }
 

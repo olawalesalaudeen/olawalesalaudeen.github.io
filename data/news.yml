@@ -51,7 +51,7 @@
   type: talk
 
 - period: "Fall 2026"
-  text: 'Our paper <a href="https://aiconstructlexis.github.io/">AI Construct Lexis</a> was accepted to the NeurIPS 2026 Evaluations and Datasets Track (to appear).'
+  text: 'Our paper <a href="https://aiconstructlexis.github.io/">AI Construct Lexis</a> was accepted to the NeurIPS 2026 Evaluations and Datasets Track.'
   year: 2026
   recent: true
   type: paper
