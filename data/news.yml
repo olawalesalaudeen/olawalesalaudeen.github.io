@@ -15,37 +15,7 @@
 # ── Recent News ─────────────────────────────────────────────────────────────
 
 - period: "Fall 2026"
-  text: 'I gave a talk at the <a href="https://evalscience.org/2026fall-nyc/">Agent Evaluation Science</a> symposium in New York City.'
-  year: 2026
-  recent: true
-  type: talk
-
-- period: "Fall 2026"
-  text: 'I gave a talk in the <a href="https://nlp.cis.upenn.edu/clunch.html">NLP seminar series (CLunch)</a> at the University of Pennsylvania.'
-  year: 2026
-  recent: true
-  type: talk
-
-- period: "Fall 2026"
-  text: 'I gave a talk at the <a href="https://events.cifar.ca/website/99821/">Canadian AI Safety Institute workshop on AI evaluation</a>.'
-  year: 2026
-  recent: true
-  type: talk
-
-- period: "Fall 2026"
-  text: 'I gave a talk in the <a href="https://hai.stanford.edu/events">AI Measurement Science (AIMS) Seminar Series</a> at Stanford HAI.'
-  year: 2026
-  recent: true
-  type: talk
-
-- period: "Fall 2026"
-  text: 'I gave a talk at the <a href="https://ai.engin.umich.edu/events/causal-ai-for-decision-making-workshop/">Causal AI for Decision Making Workshop</a> at the University of Michigan.'
-  year: 2026
-  recent: true
-  type: talk
-
-- period: "Fall 2026"
-  text: 'I gave a talk at the <a href="https://www.nationalacademies.org/units/CHPP-LSB-25-P-708/event/47085">Science of Evaluation of Artificial Intelligence for Life Sciences and Biotechnology Meeting of Experts</a> at the National Academies.'
+  text: 'I gave talks at the <a href="https://evalscience.org/2026fall-nyc/">Agent Evaluation Science</a> symposium (NYC), <a href="https://nlp.cis.upenn.edu/clunch.html">Penn NLP (CLunch)</a>, the <a href="https://events.cifar.ca/website/99821/">Canadian AI Safety Institute</a>, <a href="https://hai.stanford.edu/events">Stanford HAI (AIMS Seminar)</a>, the <a href="https://ai.engin.umich.edu/events/causal-ai-for-decision-making-workshop/">University of Michigan (Causal AI Workshop)</a>, and the <a href="https://www.nationalacademies.org/units/CHPP-LSB-25-P-708/event/47085">National Academies</a>.'
   year: 2026
   recent: true
   type: talk

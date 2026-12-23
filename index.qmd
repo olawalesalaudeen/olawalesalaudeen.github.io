@@ -1,5 +1,12 @@
 ---
 pagetitle: "Olawale Salaudeen"
+description-meta: "Incoming Assistant Professor at UIUC studying when and why AI systems generalize, how to evaluate them, and what that means for society."
+open-graph:
+  title: "Olawale (Wale) Salaudeen"
+  description: "Incoming Assistant Professor at UIUC studying when and why AI systems generalize, how to evaluate them, and what that means for society."
+twitter-card:
+  title: "Olawale (Wale) Salaudeen"
+  description: "Incoming Assistant Professor at UIUC studying when and why AI systems generalize, how to evaluate them, and what that means for society."
 listing:
   - id: news-feed
     contents: data/news.yml
@@ -9,7 +16,7 @@ listing:
 ::: {.hero-header}
 
 ::: {.hero-photo}
-![](assets/img/profile.jpg)
+![](assets/img/profile.jpg){fig-alt="Headshot of Olawale (Wale) Salaudeen"}
 
 ::: {.hero-links-block}
 
@@ -43,7 +50,7 @@ listing:
 ::: {.bio-tabs}
 
 ```{=html}
-<input type="checkbox" id="biotab-1" class="bio-tabs-input"><label for="biotab-1" class="bio-tabs-label">Bio <span class="bio-wc">~250 words</span></label><input type="checkbox" id="biotab-2" class="bio-tabs-input"><label for="biotab-2" class="bio-tabs-label">Short Bio <span class="bio-wc">~150 words</span></label><input type="checkbox" id="biotab-3" class="bio-tabs-input"><label for="biotab-3" class="bio-tabs-label">Minimal Bio <span class="bio-wc">~100 words</span></label>
+<input type="checkbox" id="biotab-1" class="bio-tabs-input"><label for="biotab-1" class="bio-tabs-label">Bio <span class="bio-wc">~250 words</span></label><input type="checkbox" id="biotab-2" class="bio-tabs-input"><label for="biotab-2" class="bio-tabs-label">Short Bio <span class="bio-wc">~150 words</span></label><input type="checkbox" id="biotab-3" class="bio-tabs-input" checked><label for="biotab-3" class="bio-tabs-label">Minimal Bio <span class="bio-wc">~100 words</span></label>
 <script>
 document.querySelectorAll('.bio-tabs-input').forEach(cb => {
   cb.addEventListener('change', () => {
@@ -89,7 +96,7 @@ Olawale (Wale) Salaudeen is an incoming Assistant Professor at the [University o
 <div class="banner-row banner-row--paired">
   <span class="banner-bell" aria-hidden="true"><iconify-icon inline icon="bi:bell-fill"></iconify-icon></span>
   <div class="recruit-banner">
-    <p>I am recruiting PhD students and postdocs for Fall 2027 at UIUC <a href="https://ece.illinois.edu/">ECE</a> (Due 01/15)/<a href="https://siebelschool.illinois.edu/">CS</a> (Due 12/15)!</p>
+    <p>I am recruiting PhD students and postdocs for Fall 2027 at UIUC! PhD applicants: apply through <a href="https://ece.illinois.edu/">ECE</a> by 01/15 (the CS deadline has passed).</p>
     <p><a href="group.html" class="recruit-secondary">See the lab page for more details →</a></p>
   </div>
   <div class="project-banner">
@@ -105,7 +112,9 @@ Olawale (Wale) Salaudeen is an incoming Assistant Professor at the [University o
 
 ## Research
 
-I am broadly interested in the **scientific foundations** of AI systems that have **beneficial societal impact**. Much of my work centers on understanding **generalization and extrapolation** in modern AI: how systems behave beyond the examples, environments, and conditions on which they were developed or directly evaluated, and what we can infer about their behavior in these new settings. I study when and why systems generalize, what properties and measurements allow us to anticipate a system's behavior under different conditions (evaluation), how we can develop methods that cause systems to generalize according to the objectives and principles we intend, and how these questions inform consequential decisions about the roles AI systems play in society. I especially like drawing on technical tools and ideas from *statistics, statistical learning theory, causality, representation learning, measurement theory, and philosophy* to study these questions. Ongoing applications of my work include **AI safety** and **AI for health and medicine**.
+I study **generalization and extrapolation** in modern AI: how systems behave beyond the examples, environments, and conditions on which they were developed or evaluated. I want to understand when and why systems generalize, how to develop methods that make them generalize the way we intend, what we can measure to anticipate their behavior in new settings, and how the answers should inform consequential decisions about the roles AI plays in society.
+
+I draw on tools and ideas from *statistics, statistical learning theory, causality, representation learning, measurement theory, and philosophy*. Ongoing applications include **AI safety** and **AI for health and medicine**.
 
 I'm especially excited about:
 
@@ -119,6 +128,7 @@ I'm especially excited about:
       <li><a href="https://arxiv.org/abs/2403.07442" target="_blank" rel="noopener">Proxy Methods for Domain Adaptation.</a> <em>AISTATS 2024</em></li>
       <li><a href="https://openreview.net/forum?id=LbFK9pUlA5" target="_blank" rel="noopener">On Domain Generalization Datasets as Proxy Benchmarks for Causal Representation Learning.</a> <em>NeurIPS 2024 CRL Workshop</em> <span class="pub-award">Oral</span></li>
     </ul>
+    <p class="area-more"><a href="publications.html?area=generalization">All generalization papers →</a></p>
     <details class="area-summary">
       <summary>Summary</summary>
       <div class="area-body">
@@ -133,6 +143,7 @@ I'm especially excited about:
       <li><a href="https://arxiv.org/abs/2505.10573" target="_blank" rel="noopener">Measurement to Meaning: A Validity-Centered Framework for AI Evaluation.</a> <em>In Review</em></li>
       <li><a href="https://openreview.net/forum?id=8yg3XadfIZ" target="_blank" rel="noopener">On Evaluating Methods vs. Evaluating Models.</a> <em>NeurIPS 2025 LLM-Eval Workshop</em> <span class="pub-award">Best Paper</span></li>
     </ul>
+    <p class="area-more"><a href="publications.html?area=evaluation">All evaluation papers →</a></p>
     <details class="area-summary">
       <summary>Summary</summary>
       <div class="area-body">
@@ -147,6 +158,7 @@ I'm especially excited about:
       <li><a href="https://openreview.net/attachment?id=gen7rBkGOu&name=pdf" target="_blank" rel="noopener">Position: Benchmarks Cannot Establish Deployment Readiness of Clinical AI.</a> <em>ICML 2026</em></li>
       <li><a href="https://openreview.net/pdf?id=xRb0taq0pD" target="_blank" rel="noopener">On Group Sufficiency Under Label Bias.</a> <em>NeurIPS 2025</em></li>
     </ul>
+    <p class="area-more"><a href="publications.html?area=society">All AI and society papers →</a></p>
     <details class="area-summary">
       <summary>Summary</summary>
       <div class="area-body">

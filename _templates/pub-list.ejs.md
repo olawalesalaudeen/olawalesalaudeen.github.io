@@ -15,10 +15,10 @@ const years = Object.keys(byYear).sort((a, b) => b - a);
 let bibIdx = 0;
 
 const tagLabels = {
-  measurement: 'Measurement',
+  measurement: 'Measurement Evaluation',
   generalization: 'Generalization',
   intervention: 'Algorithms',
-  applications: 'Applications'
+  applications: 'Applications AI & Society'
 };
 
 function tagsAttr(p) {
@@ -36,10 +36,9 @@ function linkLabel(label, p) {
 <div class="pub-bar">
   <div class="pub-filter" role="group" aria-label="Filter papers by area">
     <button type="button" class="pub-filter-chip is-active" data-filter="all">All</button>
-    <button type="button" class="pub-filter-chip" data-filter="measurement">Measurement</button>
     <button type="button" class="pub-filter-chip" data-filter="generalization">Generalization</button>
-    <button type="button" class="pub-filter-chip" data-filter="intervention">Algorithms</button>
-    <button type="button" class="pub-filter-chip" data-filter="applications">Applications</button>
+    <button type="button" class="pub-filter-chip" data-filter="measurement">Evaluation</button>
+    <button type="button" class="pub-filter-chip" data-filter="applications">AI &amp; Society</button>
   </div>
   <input type="search" id="pub-search-input" class="pub-search-input" placeholder="Search title, author, venue&hellip;" aria-label="Search publications" autocomplete="off">
 </div>
@@ -216,6 +215,15 @@ function linkLabel(label, p) {
       query = searchInput.value.trim().toLowerCase();
       apply();
     });
+  }
+
+  // Homepage themes link here as publications.html?area=<name>.
+  const areaTags = { generalization: 'generalization', evaluation: 'measurement', society: 'applications' };
+  const area = new URLSearchParams(window.location.search).get('area');
+  if (Object.prototype.hasOwnProperty.call(areaTags, area)) {
+    activeTags.add(areaTags[area]);
+    syncChips();
+    apply();
   }
 
 })();

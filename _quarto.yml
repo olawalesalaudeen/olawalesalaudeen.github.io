@@ -5,6 +5,12 @@ project:
 website:
   title: "Olawale Salaudeen"
   site-url: "https://www.olawalesalaudeen.com"
+  description: "Incoming Assistant Professor at UIUC studying when and why AI systems generalize, how to evaluate them, and what that means for society."
+  image: assets/img/profile.jpg
+  image-alt: "Headshot of Olawale (Wale) Salaudeen"
+  open-graph: true
+  twitter-card:
+    card-style: summary
   google-analytics: "G-QEE4Q14K2N"
   navbar:
     background: light
@@ -33,7 +39,7 @@ website:
         aria-label: LinkedIn
   page-footer:
     center: |
-      &copy; 2025 Olawale Salaudeen &middot; Built with [Quarto](https://quarto.org)
+      &copy; 2026 Olawale Salaudeen &middot; Built with [Quarto](https://quarto.org)
     background: light
 
 format:

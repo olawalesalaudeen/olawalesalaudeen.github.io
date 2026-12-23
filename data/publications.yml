@@ -15,7 +15,10 @@
 #   note       : optional extra (e.g. "Spotlight", "Oral", "Best Paper")
 #   year       : publication year (used for grouping)
 #   featured   : true to show on homepage Research Directions
-#   tags       : list from [measurement, generalization, intervention (shown as Algorithms), applications]
+#   tags       : list from [generalization, measurement, applications, intervention]
+#                filters match the homepage themes: generalization -> Generalization,
+#                measurement -> Evaluation, applications -> AI & Society
+#                (intervention has no filter of its own; tag those papers generalization too)
 #   links      : map of label → URL (paper, code, webpage, slides, etc.)
 #   abstract   : short description (optional)
 #   bibtex     : BibTeX citation string (shown in dropdown)

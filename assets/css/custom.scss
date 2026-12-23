@@ -28,6 +28,7 @@ $link-hover-color: $accent-deep;
 $heading-accent: $ink;
 $heading-accent-soft: $ink-2;
 $accent-warm: #ff5f05; // Illinois orange — "best paper" / honors / recruiting highlights
+$accent-warm-deep: #c84113; // darker orange, readable as small text on white
 $accent-warm-bg: rgba(255, 95, 5, 0.08);
 $accent-blue: $accent; // unify spot color (kept var name for backward compat)
 $accent-blue-bg: rgba(19, 41, 75, 0.06);
@@ -51,6 +52,15 @@ $content-max-width: 1200px;
 /*-- scss:rules --*/
 
 // ── Global ──────────────────────────────────────────────────────────────────
+
+// Orange used for text: darker on white, lighter in dark mode.
+body {
+  --warm-text: #{$accent-warm-deep};
+
+  &.quarto-dark {
+    --warm-text: #ff8a4c;
+  }
+}
 
 html {
   // Prevent horizontal jump when filters shorten the page and the scrollbar vanishes.
@@ -363,7 +373,7 @@ a {
 
     &.hero-incoming,
     .hero-incoming {
-      color: $accent-warm;
+      color: var(--warm-text);
     }
 
     &.hero-incoming-stack {
@@ -402,11 +412,11 @@ a {
     display: block;
     font-size: 0.95rem;
     line-height: 1.5;
-    color: $accent-warm;
+    color: var(--warm-text);
     margin: 0.35rem 0 0.7rem;
 
     a {
-      color: $accent-warm;
+      color: var(--warm-text);
       font-weight: 600;
       text-decoration: underline;
       text-underline-offset: 2px;
@@ -618,7 +628,7 @@ a {
     border-bottom: 1px solid rgba(19, 41, 75, 0.3);
 
     &:hover {
-      color: $accent-warm;
+      color: var(--warm-text);
       border-bottom-color: rgba(255, 95, 5, 0.5);
     }
   }
@@ -740,20 +750,20 @@ a {
     &::before {
       content: "\203A";
       display: inline-block;
-      color: $accent-warm;
+      color: var(--warm-text);
       font-weight: 700;
       transform: rotate(0deg);
       transition: transform 0.2s ease;
     }
 
     &:hover {
-      color: $accent-warm;
+      color: var(--warm-text);
       border-color: rgba(255, 95, 5, 0.5);
       background: rgba(255, 95, 5, 0.06);
     }
 
     &[aria-expanded="true"] {
-      color: $accent-warm;
+      color: var(--warm-text);
       border-color: rgba(255, 95, 5, 0.5);
       background: rgba(255, 95, 5, 0.06);
 
@@ -791,7 +801,7 @@ a {
     text-underline-offset: 2px;
 
     &:hover {
-      color: $accent-warm;
+      color: var(--warm-text);
     }
   }
 
@@ -823,7 +833,7 @@ a {
     text-underline-offset: 0.12em;
 
     &:hover {
-      color: $accent-warm;
+      color: var(--warm-text);
     }
   }
 }
@@ -993,6 +1003,12 @@ a {
       padding-left: 1.2rem;
     }
 
+    .area-more {
+      margin: 0 0 0.3rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
     .area-summary {
       margin: 0.1rem 0 0;
 
@@ -1025,7 +1041,7 @@ a {
         }
 
         &:hover {
-          color: $accent-warm;
+          color: var(--warm-text);
         }
       }
 
@@ -1035,7 +1051,7 @@ a {
     }
 
     &:nth-of-type(odd) .area-summary > summary::before {
-      color: $accent-warm;
+      color: var(--warm-text);
     }
 
     &:nth-of-type(even) .area-summary > summary::before {
@@ -1071,7 +1087,7 @@ a {
         display: inline-block;
         flex: 0 0 auto;
         width: 0.9rem;
-        color: $accent-warm;
+        color: var(--warm-text);
         font-weight: 700;
         transform: rotate(0deg);
         transition: transform 0.2s ease;
@@ -1091,7 +1107,7 @@ a {
       background: $accent-warm-bg;
 
       >summary::before {
-        color: $accent-warm;
+        color: var(--warm-text);
       }
     }
 
@@ -1124,7 +1140,7 @@ a {
       background: $accent-warm-bg;
 
       > summary::before {
-        color: $accent-warm;
+        color: var(--warm-text);
       }
     }
 
@@ -1158,7 +1174,7 @@ a {
         display: inline-block;
         flex: 0 0 auto;
         width: 0.9rem;
-        color: $accent-warm;
+        color: var(--warm-text);
         font-weight: 700;
         transform: rotate(0deg);
         transition: transform 0.2s ease;
@@ -1199,7 +1215,7 @@ a {
     }
 
     a:hover {
-      color: $accent-warm;
+      color: var(--warm-text);
       text-decoration: underline;
     }
   }
@@ -1217,7 +1233,7 @@ a {
 
   .pub-award {
     color: #fff;
-    background: $accent-warm;
+    background: $accent-warm-deep;
   }
 
   .pub-tag {
@@ -1300,7 +1316,7 @@ a {
     &::before {
       content: "\203A";
       display: inline-block;
-      color: $accent-warm;
+      color: var(--warm-text);
       font-weight: 700;
       transform: rotate(0deg);
       transition: transform 0.2s ease;
@@ -1311,7 +1327,7 @@ a {
     }
 
     &:hover {
-      color: $accent-warm;
+      color: var(--warm-text);
       border-color: rgba(255, 95, 5, 0.5);
       background: rgba(255, 95, 5, 0.06);
     }
@@ -1723,7 +1739,7 @@ a {
 
   .pub-authors,
   .pub-venue {
-    font-size: 0.82rem;
+    font-size: 0.88rem;
   }
 
   .pub-venue {
@@ -1941,7 +1957,7 @@ a {
   font-weight: 600;
   letter-spacing: 0.02em;
   color: #fff;
-  background: $accent-warm;
+  background: $accent-warm-deep;
   padding: 0.05rem 0.4rem;
   border-radius: 4px;
   vertical-align: middle;
@@ -2082,7 +2098,7 @@ a {
     box-shadow: 0 0 0 1px rgba(19, 41, 75, 0.15);
 
     .bi {
-      color: $accent-warm;
+      color: var(--warm-text);
     }
   }
 
@@ -2182,7 +2198,7 @@ a {
   }
 
   .news-type--honors {
-    color: $accent-warm;
+    color: var(--warm-text);
     background: rgba(19, 41, 75, 0.08);
   }
 
@@ -2265,14 +2281,14 @@ a {
     &::before {
       content: "\203A";
       display: inline-block;
-      color: $accent-warm;
+      color: var(--warm-text);
       font-weight: 700;
       transform: rotate(0deg);
       transition: transform 0.2s ease;
     }
 
     &:hover {
-      color: $accent-warm;
+      color: var(--warm-text);
       border-color: rgba(255, 95, 5, 0.5);
       background: rgba(255, 95, 5, 0.06);
     }
@@ -2422,7 +2438,7 @@ a {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.03em;
-  color: $accent-warm;
+  color: var(--warm-text);
   background: $accent-warm-bg;
   padding: 0.1rem 0.5rem;
   border-radius: 3px;
@@ -2857,7 +2873,7 @@ a {
     font-style: italic;
     font-weight: 400;
     line-height: 1.45;
-    color: $accent-warm;
+    color: var(--warm-text);
     margin: 0.4rem 0 0;
   }
 }
@@ -3078,7 +3094,7 @@ a {
 // ── Code & BibTeX blocks ───────────────────────────────────────────────────
 
 :not(pre) > code {
-  color: $accent-warm;
+  color: var(--warm-text);
   background: $accent-warm-bg;
   font-weight: 600;
   padding: 0.08em 0.32em;
@@ -3137,4 +3153,18 @@ pre code {
     min-width: auto;
     display: inline;
   }
+}
+
+// ── Readable line length ────────────────────────────────────────────────────
+// One narrower column for everything, so text, boxes and rules stay aligned.
+// 940px is close to the minimum that keeps the 12-stop career timeline on one row.
+#quarto-content.page-columns > main.content {
+  max-width: calc(940px + 2 * clamp(1rem, 4vw, 2rem));
+  justify-self: center;
+}
+
+.home-section > p,
+.home-section > section > p,
+.bio-tabs .bio-tabs-panel p {
+  font-size: 1.0625rem;
 }

@@ -133,6 +133,12 @@ h1, h2, h3, h4, h5, h6 { color: #ffffff !important; }
 .research-areas .related-work:nth-of-type(even) > summary::before { color: #8ab4f0 !important; }
 .research-areas .related-work > summary { color: #f5f5f4 !important; }
 .research-areas .related-work > summary:hover { color: #ffffff !important; }
+.research-areas .area .area-title { color: #f5f5f4 !important; }
+.research-areas .area .area-summary > summary { color: #8ab4f0 !important; }
+.research-areas .area .area-summary > summary:hover { color: #ff8a4c !important; }
+.research-areas .area:nth-of-type(odd) .area-summary > summary::before { color: #ff8a4c !important; }
+.research-areas .area:nth-of-type(even) .area-summary > summary::before { color: #8ab4f0 !important; }
+.research-areas.research-directions .area:nth-of-type(even) { border-color: rgba(138, 180, 240, 0.28) !important; }
 .research-areas .area-pubs li { color: #c9c7c4 !important; }
 .research-areas .area-pubs a,
 .research-areas .area-pubs .pub-title { color: #8ab4f0 !important; }
@@ -230,6 +236,8 @@ h1, h2, h3, h4, h5, h6 { color: #ffffff !important; }
 .hero-links a:hover { color: #ffffff !important; }
 .hero-email-note { color: #f87171 !important; }
 
+.group-member-name { color: #f5f5f4 !important; }
+.group-member-role { color: #a8a29e !important; }
 .group-member-links a { color: #d6d3d1 !important; }
 .group-member-links a:hover { color: #ffffff !important; }
 
@@ -306,7 +314,12 @@ h1, h2, h3, h4, h5, h6 { color: #ffffff !important; }
   background: linear-gradient(180deg, rgba(138, 180, 240, 0.25), rgba(138, 180, 240, 0.05)) !important;
 }
 
-.news-dot { border-color: #1c1917 !important; }
+.news-timeline .news-entry .news-dot {
+  background: #2b2a2a !important;
+  border-color: #1c1917 !important;
+  box-shadow: 0 0 0 1px rgba(138, 180, 240, 0.35) !important;
+}
+.news-timeline .news-entry .news-dot .bi { color: #8ab4f0 !important; }
 
 .news-type-badge {
   font-weight: 700 !important;
@@ -1193,3 +1206,8 @@ a {
     display: inline;
   }
 }
+
+.quarto-dark footer.footer,
+.quarto-dark .nav-footer { background: #1c1917 !important; }
+
+.talks-note { color: #a8a29e !important; }
