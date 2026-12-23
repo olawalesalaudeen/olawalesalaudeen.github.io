@@ -63,7 +63,7 @@ Olawale (Wale) Salaudeen is an incoming Assistant Professor at the [University o
 
 His research is concerned with the scientific foundations of AI systems that have positive societal impact. A central question underlying this goal is one of generalization: when can we know that an AI system will do something we have never directly observed it do in a particular context? He approaches this question by developing the science of valid measurement and prediction of AI capabilities and risks, studying the mechanisms that govern AI behavior and generalization, and developing algorithms and interventions that help AI systems remain reliable as conditions change. His work has appeared in leading AI and machine learning venues and received a Best Paper Award at the NeurIPS 2025 Workshop on Evaluating the Evolving LLM Lifecycle.
 
-He has received a Sloan Scholarship, a Beckman Graduate Research Fellowship, a GEM Associate Fellowship, and an NSF Miniature Brain Machinery Traineeship. He has interned at Sandia National Laboratories, Google Brain, Cruise LLC, and the [Max Planck Institute for Intelligent Systems](https://is.mpg.de/). He received a B.S. in Mechanical Engineering from [Texas A&M University](https://www.tamu.edu/).
+He was an Alfred P. Sloan Scholar and has received a Beckman Institute Graduate Fellowship, a GEM Associate Fellowship, and an NSF Miniature Brain Machinery Traineeship. He has interned at Sandia National Laboratories, Google Brain, Cruise LLC, and the [Max Planck Institute for Intelligent Systems](https://is.mpg.de/). He received a B.S. in Mechanical Engineering from [Texas A&M University](https://www.tamu.edu/).
 
 :::
 
@@ -355,32 +355,9 @@ I'm especially excited about:
 </script>
 ```
 
-:::
+My research has been generously supported by several fellowships. As a postdoc, I was an AI Center Fellow in Residence at [Schmidt Sciences](https://www.schmidtsciences.org/) and a Postdoctoral Scholar at the [Eric and Wendy Schmidt Center](https://www.ericandwendyschmidtcenter.org/) at the Broad Institute. During my Ph.D., I was supported as an Alfred P. Sloan Scholar and by a [Beckman Institute Graduate Fellowship](https://beckman.illinois.edu/about/news/article/2020/05/08/seven-named-2020-beckman-institute-graduate-fellows), a [GEM Associate Fellowship](https://www.gemfellowship.org/gem-fellowship-program), and an [NSF Miniature Brain Machinery Traineeship](https://minibrain.beckman.illinois.edu/).
 
-::: {.home-section}
-
-## Selected Honors
-
-```{=html}
-<ul class="honor-list">
-  <li>Best Paper, NeurIPS 2025 Workshop on Evaluating the Evolving LLM Lifecycle</li>
-  <li>Schmidt Sciences AI Center Fellowship</li>
-  <li>Postdoc Scholar, Eric and Wendy Schmidt Center, Broad Institute</li>
-</ul>
-<details class="honor-more">
-  <summary><span class="honor-toggle"></span></summary>
-  <ul class="honor-list">
-    <li>NeurIPS 2025 Top Area Chair</li>
-    <li>NYU Tandon Faculty First-Look Fellow</li>
-    <li>Georgia Tech FOCUS Fellow</li>
-    <li>Sloan Scholarship</li>
-    <li>Beckman Graduate Research Fellowship</li>
-    <li>GEM Associate Fellowship</li>
-    <li>NSF Miniature Brain Machinery Traineeship</li>
-    <li>ICML 2022 Top Reviewer (10%)</li>
-  </ul>
-</details>
-```
+I have also been recognized as an NYU [Tandon Faculty First-Look Fellow](https://engineering.nyu.edu/about/diversity-inclusion/tandon-faculty-first-look) and a Georgia Tech [FOCUS Fellow](https://focus.gatech.edu/).
 
 :::
 

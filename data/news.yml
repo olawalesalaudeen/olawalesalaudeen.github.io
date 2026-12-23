@@ -123,6 +123,12 @@
   type: paper
 
 - period: "Fall 2025"
+  text: 'I was recognized as a Top Area Chair for NeurIPS 2025.'
+  year: 2025
+  recent: false
+  type: honors
+
+- period: "Fall 2025"
   text: 'Our <a href="https://hai.stanford.edu/policy/validating-claims-about-ai-a-policymakers-guide">policy brief</a> on validating claims about AI is now available.'
   year: 2025
   recent: false
