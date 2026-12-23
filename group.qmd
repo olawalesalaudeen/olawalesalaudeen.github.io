@@ -35,7 +35,7 @@ subtitle: "Advancing the scientific and engineering foundations of machine intel
 
 :::
 
-[See previous research advisees ↓](#previous){.section-link}
+[See previous research mentees ↓](#previous){.section-link}
 
 :::
 
@@ -89,7 +89,7 @@ Learn more about:
 
 ::: {.home-section}
 
-## Selected Research Advisees and Close Student Collaborators<sup>&dagger;</sup>
+## Selected Research Mentees and Close Student Collaborators<sup>&dagger;</sup>
 
 ### Current
 
