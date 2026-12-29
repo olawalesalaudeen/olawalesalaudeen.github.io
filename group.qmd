@@ -35,7 +35,7 @@ subtitle: "Advancing the scientific and engineering foundations of machine intel
 
 :::
 
-[See previous research mentees ↓](#previous){.section-link}
+[See previous research mentees and collaborators ↓](#previous){.section-link}
 
 :::
 

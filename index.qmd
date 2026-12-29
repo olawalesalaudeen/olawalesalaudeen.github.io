@@ -1,5 +1,5 @@
 ---
-pagetitle: "Olawale Salaudeen"
+pagetitle: "Olawale (Wale) Salaudeen"
 description-meta: "Incoming Assistant Professor at UIUC studying when and why AI systems generalize, how to evaluate them, and what that means for society."
 open-graph:
   title: "Olawale (Wale) Salaudeen"

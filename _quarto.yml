@@ -3,7 +3,7 @@ project:
   output-dir: _site
 
 website:
-  title: "Olawale Salaudeen"
+  title: "Olawale (Wale) Salaudeen"
   site-url: "https://www.olawalesalaudeen.com"
   description: "Incoming Assistant Professor at UIUC studying when and why AI systems generalize, how to evaluate them, and what that means for society."
   image: assets/img/profile.jpg
