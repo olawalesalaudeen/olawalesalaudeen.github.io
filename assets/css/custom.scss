@@ -2860,6 +2860,18 @@ a {
   }
 }
 
+.research-areas.research-directions.joining-dropdown > .area {
+  background: $surface;
+  border: 1px solid $rule;
+  padding: 0.85rem 1rem 0.75rem;
+
+  > summary .area-title {
+    font-family: $headings-font-family;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+}
+
 .lab-intro {
   margin-bottom: 2.5rem;
 }

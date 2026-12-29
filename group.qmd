@@ -44,7 +44,12 @@ Our research centers on a fundamental question: how can we understand, predict, 
 
 ::: {.home-section}
 
-## Joining {#joining}
+```{=html}
+<div class="research-areas research-directions joining-dropdown">
+  <details class="area" id="joining">
+    <summary><span class="area-title">Joining the lab</span></summary>
+    <div class="area-body">
+```
 
 ::: {.recruit-banner}
 
@@ -88,11 +93,22 @@ Learn more about:
 </div>
 ```
 
+```{=html}
+    </div>
+  </details>
+</div>
+```
+
 :::
 
 ::: {.home-section}
 
-## Selected Research Mentees and Close Student Collaborators<sup>&dagger;</sup>
+```{=html}
+<div class="research-areas research-directions joining-dropdown">
+  <details class="area" id="mentees">
+    <summary><span class="area-title">Selected Research Mentees and Close Student Collaborators<sup>&dagger;</sup></span></summary>
+    <div class="area-body">
+```
 
 ### Current
 
@@ -120,6 +136,28 @@ Learn more about:
   <li><a href="https://www.linkedin.com/in/vikram-duvvur" target="_blank" rel="noopener">Vikram Duvvur</a>: Undergrad @ UIUC (2021&ndash;22) <span class="advisee-arrow">&rarr; MS in Machine Learning @ CMU</span></li>
   <li><a href="https://www.linkedin.com/in/elsayeaa" target="_blank" rel="noopener">Ahmed Elsayed</a>: Undergrad DREU @ UIUC (summer 2021) <span class="advisee-arrow">&rarr; Software Engineer, Microsoft</span></li>
 </ul>
+```
+
+```{=html}
+    </div>
+  </details>
+</div>
+<script>
+  function openDetailsForHash() {
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (!target) return;
+    for (let el = target; el; el = el.parentElement) {
+      if (el.tagName === "DETAILS") el.open = true;
+    }
+    target.scrollIntoView();
+  }
+  window.addEventListener("hashchange", openDetailsForHash);
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest('a[href^="#"]');
+    if (link && link.getAttribute("href") === location.hash) openDetailsForHash();
+  });
+  document.addEventListener("DOMContentLoaded", openDetailsForHash);
+</script>
 ```
 
 :::
