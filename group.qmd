@@ -1,9 +1,12 @@
 ---
 title: "Lab"
-subtitle: "Advancing the scientific and engineering foundations of machine intelligence that is capable, safe, and beneficial to society."
 ---
 
 ::: {.home-section}
+
+::: {.lab-intro}
+Our research centers on a fundamental question: how can we understand, predict, and shape AI behavior, even in settings we have yet to observe? Drawing on principles of causality and invariance, measurement science, and machine learning, we develop theory and computational methods to address this question and make machine intelligence more reliable, safe, and beneficial to society.
+:::
 
 ::: {.group-members}
 
