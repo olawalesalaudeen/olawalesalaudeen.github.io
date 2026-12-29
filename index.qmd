@@ -119,7 +119,7 @@ I'm especially excited about:
 ```{=html}
 <div class="research-areas research-directions">
   <div class="area">
-    <div class="area-title">Algorithms for improved generalization in AI <em>(incl. causality and compositionality via pre-/post-training)</em></div>
+    <div class="area-title">Methods for improved generalization in AI <em>(incl. causality and compositionality via pre-/post-training)</em></div>
     <ul class="area-pubs">
       <li><a href="https://arxiv.org/abs/2504.00186" target="_blank" rel="noopener">Are Domain Generalization Benchmarks with Accuracy on the Line Misspecified?</a> <em>TMLR 2025</em> <span class="pub-award">(J2C)</span> <em>+ ICLR 2026 Journal Track</em></li>
       <li><a href="https://arxiv.org/abs/2510.24884" target="_blank" rel="noopener">Aggregation Hides OOD Generalization Failures from Spurious Correlations.</a> <em>NeurIPS 2025</em> <span class="pub-award">(Spotlight)</span></li>
