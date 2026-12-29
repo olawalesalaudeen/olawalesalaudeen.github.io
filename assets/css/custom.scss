@@ -1,10 +1,10 @@
 /*-- scss:defaults --*/
 
-// Typography — Newsprint / working-paper (matching aiconstructlexis_dev)
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+// Typography
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap');
 
-$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-$headings-font-family: 'Newsreader', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+$font-family-sans-serif: Georgia, 'Times New Roman', serif;
+$headings-font-family: Georgia, 'Times New Roman', serif;
 $font-family-monospace: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
 // Colors — Newsprint palette (cream paper + warm ink + Illinois accents)
@@ -109,16 +109,16 @@ h6 {
 }
 
 h1 {
-  font-size: 2.15rem;
+  font-size: 1.65rem;
 }
 
 h2 {
-  font-size: 1.55rem;
+  font-size: 1.25rem;
   margin-top: 1rem;
 }
 
 h3 {
-  font-size: 1.22rem;
+  font-size: 1.125rem;
 }
 
 a {
@@ -152,7 +152,7 @@ a {
   border-bottom: 2px solid $ink;
   padding-top: 0.85rem;
   padding-bottom: 0.6rem;
-  font-size: 0.92rem;
+  font-size: 0.9375rem;
   letter-spacing: 0.005em;
   backdrop-filter: none;
   background: $paper !important;
@@ -161,7 +161,7 @@ a {
   .navbar-brand {
     font-family: $headings-font-family;
     font-weight: 600;
-    font-size: 1.18rem;
+    font-size: 1.125rem;
     letter-spacing: -0.005em;
     color: $ink;
   }
@@ -233,7 +233,7 @@ a {
 .nav-footer {
   border-top: 1px solid $rule;
   padding: 1.5rem 0;
-  font-size: 0.82rem;
+  font-size: 0.8125rem;
   color: $ink-faint;
   text-align: center;
   position: relative;
@@ -357,7 +357,7 @@ a {
 
   .hero-name {
     font-family: $headings-font-family;
-    font-size: 1.9rem;
+    font-size: 1.65rem;
     font-weight: 600;
     margin-bottom: 0.2rem;
     letter-spacing: -0.012em;
@@ -366,7 +366,7 @@ a {
   }
 
   .hero-title {
-    font-size: 0.9rem;
+    font-size: 0.9375rem;
     color: $text-secondary;
     margin-bottom: 0.3rem;
     line-height: 1.4;
@@ -383,11 +383,11 @@ a {
     }
 
     .hero-illinois {
-      color: $accent;
+      color: $ink-muted;
     }
 
     &.hero-msr {
-      color: #0067b8;
+      color: $ink-muted;
     }
   }
 
@@ -402,7 +402,7 @@ a {
   }
 
   .hero-email {
-    font-size: 0.92rem;
+    font-size: 0.9375rem;
     color: $text-secondary;
     margin-bottom: 0.6rem;
     letter-spacing: 0.01em;
@@ -410,7 +410,7 @@ a {
 
   .hero-recruit {
     display: block;
-    font-size: 0.95rem;
+    font-size: 0.9375rem;
     line-height: 1.5;
     color: var(--warm-text);
     margin: 0.35rem 0 0.7rem;
@@ -479,7 +479,7 @@ a {
 
 .hero-email-note {
   display: block;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 500;
   line-height: 1.2;
   color: #c62828;
@@ -488,7 +488,7 @@ a {
 
 .job-market {
   font-family: $font-family-sans-serif;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -503,7 +503,7 @@ a {
 
   .jm-links a {
     font-weight: 600;
-    font-size: 0.78rem;
+    font-size: 0.75rem;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: $accent;
@@ -533,7 +533,7 @@ a {
 
   .hero-statement {
     font-family: $font-family-sans-serif;
-    font-size: 1.15rem;
+    font-size: 1.125rem;
     line-height: 1.55;
     color: $ink;
     font-style: normal;
@@ -581,20 +581,10 @@ a {
     justify-content: center;
   }
 
-  &.banner-row--paired {
-    .banner-bell {
-      align-self: center;
-    }
-  }
-
   @media (max-width: 720px) {
     &.banner-row--paired {
       flex-wrap: wrap;
       justify-content: center;
-
-      .banner-bell {
-        display: none;
-      }
 
       .recruit-banner,
       .project-banner {
@@ -604,22 +594,10 @@ a {
   }
 }
 
-.banner-bell {
-  flex: 0 0 auto;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #ef2020;
-  font-size: 1.55rem;
-  line-height: 1;
-  transform-origin: top center;
-  animation: banner-bell-shake 1.8s ease-in-out infinite;
-}
-
 .banner-news-link {
   text-align: left;
   margin: -0.55rem 0 1.35rem;
-  font-size: 0.85rem;
+  font-size: 0.8125rem;
 
   a {
     color: $accent;
@@ -634,44 +612,6 @@ a {
   }
 }
 
-@keyframes banner-bell-shake {
-  0%,
-  50%,
-  100% {
-    transform: rotate(0deg);
-  }
-
-  5% {
-    transform: rotate(14deg);
-  }
-
-  10% {
-    transform: rotate(-12deg);
-  }
-
-  15% {
-    transform: rotate(10deg);
-  }
-
-  20% {
-    transform: rotate(-8deg);
-  }
-
-  25% {
-    transform: rotate(5deg);
-  }
-
-  30% {
-    transform: rotate(0deg);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .banner-bell {
-    animation: none;
-  }
-}
-
 .recruit-banner {
   margin: 0 0 1.5rem;
   padding: 0.85rem 1.25rem;
@@ -679,7 +619,7 @@ a {
   color: $accent;
   border-radius: 10px;
   text-align: center;
-  font-size: 0.9rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.4;
 
@@ -707,7 +647,7 @@ a {
 
   .recruit-row-label {
     font-weight: 400;
-    font-size: 0.85rem;
+    font-size: 0.8125rem;
     color: $accent;
     opacity: 0.78;
     white-space: nowrap;
@@ -730,7 +670,7 @@ a {
     justify-content: center;
     gap: 0.4rem;
     padding: 0.35rem 0.95rem;
-    font-size: 0.85rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     font-family: inherit;
     color: $accent;
@@ -773,7 +713,7 @@ a {
   .research-details {
     margin: 0 auto;
     max-width: 52rem;
-    font-size: 0.85rem;
+    font-size: 0.8125rem;
     font-weight: 400;
     line-height: 1.55;
     text-align: left;
@@ -806,11 +746,11 @@ a {
 .project-banner {
   margin: 0 0 1.5rem;
   padding: 0.85rem 1.25rem;
-  background: rgba(19, 41, 75, 0.06);
+  background: $paper-shade;
   color: $accent;
   border-radius: 10px;
   text-align: center;
-  font-size: 0.9rem;
+  font-size: 0.9375rem;
   font-weight: 400;
   line-height: 1.45;
 
@@ -895,7 +835,7 @@ a {
 .group-member-name {
   display: block;
   margin: 0;
-  font-size: 0.95rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.2;
   color: $ink;
@@ -904,7 +844,7 @@ a {
 .group-member-role {
   display: block;
   margin: 0;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 400;
   line-height: 1.25;
   color: $ink-muted;
@@ -915,7 +855,7 @@ a {
   justify-content: center;
   align-items: center;
   gap: 0.5rem;
-  font-size: 1.15rem;
+  font-size: 1.125rem;
   margin: 0;
   line-height: 1;
 
@@ -948,7 +888,7 @@ a {
 .quarto-container .hero-research,
 .hero-research {
   display: block;
-  font-size: 0.95rem;
+  font-size: 0.9375rem;
   font-weight: 400;
   line-height: 1.75;
   color: $ink;
@@ -971,20 +911,13 @@ a {
     padding: 0.75rem 0.9rem 0.65rem;
     margin: 0 0 0.75rem;
 
-    &:nth-of-type(odd) {
-      background: $accent-warm-bg;
-      border: 1px solid rgba(255, 95, 5, 0.22);
-    }
-
-    &:nth-of-type(even) {
-      background: $accent-blue-bg;
-      border: 1px solid rgba(19, 41, 75, 0.18);
-    }
+    background: $surface;
+    border: 1px solid $rule;
 
     .area-title {
       display: block;
       padding: 0.05rem 0 0.3rem;
-      font-size: 0.95rem;
+      font-size: 0.9375rem;
       font-weight: 600;
       line-height: 1.5;
       color: $ink;
@@ -997,7 +930,7 @@ a {
 
     .area-more {
       margin: 0 0 0.3rem;
-      font-size: 0.9rem;
+      font-size: 0.9375rem;
       line-height: 1.5;
     }
 
@@ -1012,7 +945,7 @@ a {
         gap: 0.45rem;
         padding: 0.15rem 0;
         font-family: inherit;
-        font-size: 0.9rem;
+        font-size: 0.9375rem;
         font-weight: 500;
         line-height: 1.5;
         color: $accent;
@@ -1042,11 +975,7 @@ a {
       }
     }
 
-    &:nth-of-type(odd) .area-summary > summary::before {
-      color: var(--warm-text);
-    }
-
-    &:nth-of-type(even) .area-summary > summary::before {
+    .area-summary > summary::before {
       color: $accent;
     }
   }
@@ -1064,7 +993,7 @@ a {
       gap: 0.6rem;
       padding: 0.4rem 0.2rem;
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.9375rem;
       font-weight: 400;
       line-height: 1.75;
       color: $ink;
@@ -1094,22 +1023,6 @@ a {
       transform: rotate(90deg);
     }
 
-    // Alternate Illinois orange / blue background tints
-    &:nth-of-type(odd) {
-      background: $accent-warm-bg;
-
-      >summary::before {
-        color: var(--warm-text);
-      }
-    }
-
-    &:nth-of-type(even) {
-      background: $accent-blue-bg;
-
-      >summary::before {
-        color: $accent;
-      }
-    }
   }
 
   .area-body {
@@ -1117,7 +1030,7 @@ a {
 
     p {
       margin: 0 0 0.7rem;
-      font-size: 0.95rem;
+      font-size: 0.9375rem;
       line-height: 1.6;
       color: $text-secondary;
     }
@@ -1152,7 +1065,7 @@ a {
       gap: 0.6rem;
       padding: 0.4rem 0.2rem;
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.9375rem;
       font-weight: 400;
       line-height: 1.75;
       color: $ink;
@@ -1193,7 +1106,7 @@ a {
     padding-left: 1.2rem;
 
     li {
-      font-size: 0.9rem;
+      font-size: 0.9375rem;
       line-height: 1.45;
       color: $text-secondary;
       margin: 0.25rem 0;
@@ -1215,7 +1128,7 @@ a {
   .pub-award,
   .pub-tag {
     display: inline-block;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.02em;
     padding: 0.05rem 0.4rem;
@@ -1293,7 +1206,7 @@ a {
     align-items: center;
     gap: 0.4rem;
     padding: 0.35rem 0.95rem;
-    font-size: 0.9rem;
+    font-size: 0.9375rem;
     font-weight: 600;
     color: $accent;
     border: 1px solid rgba(19, 41, 75, 0.3);
@@ -1404,7 +1317,7 @@ a {
   }
 
   .timeline-mentor {
-    font-size: 0.62rem;
+    font-size: 0.75rem;
     line-height: 1.2;
     color: $ink-faint;
 
@@ -1452,21 +1365,21 @@ a {
   }
 
   .timeline-year {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: $ink-2;
     letter-spacing: 0.01em;
   }
 
   .timeline-org {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     font-weight: 600;
     line-height: 1.2;
     color: $ink-2;
   }
 
   .timeline-role {
-    font-size: 0.66rem;
+    font-size: 0.75rem;
     line-height: 1.2;
     color: $ink-faint;
   }
@@ -1506,7 +1419,7 @@ a {
   margin: 1.5rem 0;
 
   h2 {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     font-weight: 600;
     margin-bottom: 1rem;
     padding-bottom: 0.45rem;
@@ -1516,7 +1429,7 @@ a {
   }
 
   h3 {
-    font-size: 1.15rem;
+    font-size: 1.125rem;
     font-weight: 600;
     margin: 1.75rem 0 0.75rem;
     padding-bottom: 0.35rem;
@@ -1537,7 +1450,7 @@ a {
   li {
     margin: 0;
     padding: 0.45rem 0.8rem;
-    font-size: 0.9rem;
+    font-size: 0.9375rem;
     line-height: 1.3;
     color: $ink;
     background: #f5f5f4;
@@ -1575,7 +1488,7 @@ a {
     order: 1;
     cursor: pointer;
     font-family: $font-family-sans-serif;
-    font-size: 0.82rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     letter-spacing: 0.02em;
     color: $text-secondary;
@@ -1599,7 +1512,7 @@ a {
     .bio-wc {
       font-weight: 500;
       color: $text-tertiary;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
     }
   }
 
@@ -1661,7 +1574,7 @@ a {
 .featured-work,
 .theme-pubs {
   .pub-year {
-    font-size: 1.3rem;
+    font-size: 1.25rem;
     font-weight: 700;
     color: $heading-accent;
     margin: 2.5rem 0 1rem;
@@ -1726,12 +1639,12 @@ a {
   }
 
   .pub-title {
-    font-size: 0.95rem;
+    font-size: 0.9375rem;
   }
 
   .pub-authors,
   .pub-venue {
-    font-size: 0.88rem;
+    font-size: 0.8125rem;
   }
 
   .pub-venue {
@@ -1759,7 +1672,7 @@ a {
 .pub-title,
 .featured-title {
   font-family: $headings-font-family;
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 600;
   color: $heading-accent;
   line-height: 1.4;
@@ -1768,13 +1681,13 @@ a {
 
 .pub-authors,
 .featured-authors {
-  font-size: 0.9rem;
+  font-size: 0.9375rem;
   color: #57534e;
   margin-bottom: 0.2rem;
 }
 
 .pub-author-note {
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   color: $text-secondary;
   font-style: italic;
   margin-bottom: 0.25rem;
@@ -1782,7 +1695,7 @@ a {
 
 .pub-venue,
 .featured-venue {
-  font-size: 0.88rem;
+  font-size: 0.8125rem;
   color: $text-secondary;
   font-style: italic;
 }
@@ -1810,7 +1723,7 @@ a {
   width: 280px;
   max-width: 280px;
   padding: 0.4rem 0.9rem;
-  font-size: 0.88rem;
+  font-size: 0.8125rem;
   font-family: $font-family-sans-serif;
   color: $ink;
   background: $paper;
@@ -1854,7 +1767,7 @@ a {
   .pub-filter-chip {
     appearance: none;
     font-family: $font-family-sans-serif;
-    font-size: 0.85rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     letter-spacing: 0.005em;
     color: $ink-muted;
@@ -1890,7 +1803,7 @@ a {
   display: inline-flex;
   align-items: center;
   font-family: $font-family-sans-serif;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.01em;
   color: $text-tertiary;
@@ -1945,7 +1858,7 @@ a {
   display: inline-block;
   font-style: normal;
   font-family: $font-family-sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   color: #fff;
@@ -1959,7 +1872,7 @@ a {
   display: inline-block;
   font-style: normal;
   font-family: $font-family-sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   color: $accent;
@@ -1970,7 +1883,7 @@ a {
 }
 
 .featured-abstract {
-  font-size: 0.9rem;
+  font-size: 0.9375rem;
   color: #57534e;
   margin-top: 0.5rem;
   line-height: 1.6;
@@ -1984,7 +1897,7 @@ a {
 }
 
 .pub-link {
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 500;
   font-family: $font-family-sans-serif;
   letter-spacing: 0.02em;
@@ -2029,7 +1942,7 @@ a {
   .news-entry {
     position: relative;
     padding: 0.55rem 0;
-    font-size: 0.93rem;
+    font-size: 0.9375rem;
     line-height: 1.55;
     transition: transform 0.15s ease;
   }
@@ -2168,13 +2081,13 @@ a {
     font-weight: 600;
     color: $link-color;
     white-space: nowrap;
-    font-size: 0.88rem;
+    font-size: 0.8125rem;
   }
 
   .news-type-badge {
     display: inline-block;
     font-family: $font-family-sans-serif;
-    font-size: 0.62rem;
+    font-size: 0.75rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -2248,7 +2161,7 @@ a {
   margin-top: 1.5rem;
 
   summary {
-    font-size: 0.9rem;
+    font-size: 0.9375rem;
     font-weight: 600;
     color: $accent;
     cursor: pointer;
@@ -2303,7 +2216,7 @@ a {
 
 .talks-note {
   display: block;
-  font-size: 0.85rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   color: $ink-muted;
   margin: -0.35rem 0 1.25rem;
@@ -2321,7 +2234,7 @@ a {
 
 .talk-section-title {
   font-family: $headings-font-family;
-  font-size: 1.4rem;
+  font-size: 1.25rem;
   font-weight: 600;
   color: $heading-accent;
   margin-bottom: 1.2rem;
@@ -2335,7 +2248,7 @@ a {
 .talk-type-badge {
   display: inline-block;
   font-family: $font-family-sans-serif;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -2418,7 +2331,7 @@ a {
 
 .talk-title {
   font-family: $headings-font-family;
-  font-size: 1.02rem;
+  font-size: 1rem;
   font-weight: 600;
   color: $heading-accent;
   line-height: 1.4;
@@ -2426,7 +2339,7 @@ a {
 
 .talk-note {
   display: inline-block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.03em;
@@ -2442,7 +2355,7 @@ a {
 }
 
 .talk-venue-row {
-  font-size: 0.88rem;
+  font-size: 0.8125rem;
   color: $text-secondary;
   line-height: 1.6;
   padding: 0.1rem 0;
@@ -2534,7 +2447,7 @@ a {
 
   h3 {
     font-family: $headings-font-family;
-    font-size: 1.25rem;
+    font-size: 1.125rem;
     font-weight: 600;
     letter-spacing: -0.01em;
     line-height: 1.25;
@@ -2546,7 +2459,7 @@ a {
   }
 
   p {
-    font-size: 0.93rem;
+    font-size: 0.9375rem;
     color: $ink-2;
     line-height: 1.6;
     margin-bottom: 0.7rem;
@@ -2585,7 +2498,7 @@ a {
   }
 
   li {
-    font-size: 0.85rem;
+    font-size: 0.8125rem;
     color: #57534e;
     line-height: 1.5;
     padding: 0.3rem 0;
@@ -2610,7 +2523,7 @@ a {
 
 .section-link {
   display: inline-block;
-  font-size: 0.88rem;
+  font-size: 0.8125rem;
   font-weight: 500;
   color: $accent;
   padding: 0.2rem 0;
@@ -2639,7 +2552,7 @@ a {
   }
 
   .theme-description {
-    font-size: 0.95rem;
+    font-size: 0.9375rem;
     color: #292524;
     line-height: 1.65;
     margin-bottom: 1rem;
@@ -2718,7 +2631,7 @@ a {
 
 .bib-content {
   font-family: $font-family-monospace;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   line-height: 1.5;
   color: #292524;
   margin: 0;
@@ -2734,7 +2647,7 @@ a {
   gap: 8px;
   font-family: $font-family-sans-serif;
   font-weight: 600;
-  font-size: 0.85rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.005em;
   color: $paper;
   background: $ink;
@@ -2759,7 +2672,7 @@ a {
   margin: 2rem 0;
 
   h3 {
-    font-size: 1.35rem;
+    font-size: 1.125rem;
     font-weight: 700;
     margin-bottom: 1rem;
     color: $heading-accent;
@@ -2771,7 +2684,7 @@ a {
 .cv-item {
   margin-bottom: 0.8rem;
   padding-left: 0;
-  font-size: 0.93rem;
+  font-size: 0.9375rem;
   line-height: 1.5;
 
   .cv-dates {
@@ -2851,7 +2764,7 @@ a {
 .quarto-title-block .quarto-title {
   h1.title {
     font-family: $headings-font-family;
-    font-size: 2.1rem;
+    font-size: 1.65rem;
     font-weight: 600;
     letter-spacing: -0.012em;
     color: $ink;
@@ -2867,7 +2780,7 @@ a {
 
   > summary .area-title {
     font-family: $headings-font-family;
-    font-size: 1.25rem;
+    font-size: 1.125rem;
     font-weight: 600;
   }
 }
@@ -2957,7 +2870,7 @@ a {
       margin: 0;
       padding: 0;
       align-self: start;
-      font-size: 1.15rem;
+      font-size: 1.125rem;
       line-height: 1.35;
 
       a {
@@ -2983,7 +2896,7 @@ a {
       gap: 0.4rem;
 
       .listing-category {
-        font-size: 0.72rem;
+        font-size: 0.75rem;
         font-weight: 600;
         text-transform: uppercase;
         letter-spacing: 0.04em;
@@ -3011,7 +2924,7 @@ a {
       max-width: none;
       width: 100%;
       color: #57534e;
-      font-size: 0.95rem;
+      font-size: 0.9375rem;
       line-height: 1.65;
 
       a {
@@ -3033,7 +2946,7 @@ a {
       padding-top: 0.15rem;
 
       .listing-date {
-        font-size: 0.82rem;
+        font-size: 0.8125rem;
         color: $text-tertiary;
         font-weight: 500;
       }
@@ -3069,14 +2982,14 @@ a {
 #quarto-sidebar {
   .quarto-listing-category-title {
     font-family: $headings-font-family;
-    font-size: 0.95rem;
+    font-size: 0.9375rem;
     font-weight: 600;
     color: $heading-accent-soft;
     margin-bottom: 0.65rem;
   }
 
   .quarto-listing-category .category {
-    font-size: 0.85rem;
+    font-size: 0.8125rem;
     padding: 0.35rem 0.65rem;
     margin-bottom: 0.35rem;
     border-radius: 8px;
@@ -3126,15 +3039,15 @@ pre code {
 
 @media (max-width: 768px) {
   h1 {
-    font-size: 1.8rem;
+    font-size: 1.5rem;
   }
 
   h2 {
-    font-size: 1.3rem;
+    font-size: 1.2rem;
   }
 
   .hero-text .hero-name {
-    font-size: 2rem;
+    font-size: 1.5rem;
   }
 
   #quarto-content {
@@ -3164,6 +3077,120 @@ pre code {
 
 .home-section > p,
 .home-section > section > p,
+.home-section .experience-note p,
 .bio-tabs .bio-tabs-panel p {
-  font-size: 1.0625rem;
+  font-size: 1rem;
 }
+
+.hero-bio .bio-tabs-label,
+.banner-row p,
+.banner-news-link,
+.home-section .area-title,
+.home-section .area-pubs li,
+.home-section .area-more,
+.home-section .area-summary > summary,
+.home-section .area-body p,
+.home-section .section-link,
+.home-section .news-date,
+.home-section .news-text,
+.home-section .older-news > summary,
+.hero-identity .hero-title,
+.hero-identity .hero-incoming,
+.hero-identity .hero-illinois,
+.pub-title,
+.pub-authors,
+.pub-author-note,
+.pub-venue,
+.pub-note,
+.pub-note-info,
+.talks-note,
+.talk-venue-name,
+.talk-venue-date,
+.talk-venue-link {
+  font-size: 1rem !important;
+}
+
+.pub-title {
+  font-family: $font-family-sans-serif !important;
+  letter-spacing: normal !important;
+}
+
+.pub-list .pub-entry {
+  padding: 1rem 0.6rem;
+
+  .pub-title,
+  .pub-authors,
+  .pub-author-note,
+  .pub-venue,
+  .pub-note-info {
+    color: $ink;
+    font-style: normal;
+  }
+
+  .pub-title { margin-bottom: 0.3rem; font-weight: 700; color: $accent-warm-deep; }
+  .pub-venue strong { color: $accent; }
+  .pub-authors,
+  .pub-authors .pub-author-note { color: #44403c; }
+  .pub-authors .pub-self { color: $ink; }
+  .pub-authors { margin-bottom: 0.2rem; }
+  .pub-venue,
+  .pub-venue strong,
+  .pub-self { font-weight: 700; }
+
+  .pub-note-info {
+    display: inline;
+    font-family: inherit;
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: normal;
+    background: none;
+    padding: 0;
+  }
+
+  .pub-links { margin-top: 0.35rem; }
+
+  .pub-link {
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: normal;
+    min-height: 0;
+  }
+}
+
+.pub-list .pub-entry .pub-note,
+.research-areas .pub-award {
+  display: inline;
+  font-family: inherit;
+  font-size: inherit !important;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: normal;
+  color: inherit !important;
+  background: none !important;
+  padding: 0;
+  border-radius: 0;
+}
+
+.pub-list .pub-entry .pub-cite {
+  line-height: 1.6;
+
+  > span { display: inline; }
+}
+
+.talk-title { color: $accent-warm-deep !important; }
+
+.pub-list .pub-entry .pub-note,
+.research-areas .pub-award { color: $accent-warm-deep !important; }
+
+.pub-filter-chip,
+.pub-search-input,
+.pub-search-input::placeholder { font-size: 1rem !important; }
+
+.pub-filter .pub-filter-chip.is-active { border-bottom-color: $accent-warm; }
+.pub-search-input:focus {
+  border-color: $accent-warm;
+  box-shadow: 0 0 0 3px rgba(255, 95, 5, 0.18);
+}
+
+.research-areas .area-pubs li > em { color: $accent-warm-deep; }

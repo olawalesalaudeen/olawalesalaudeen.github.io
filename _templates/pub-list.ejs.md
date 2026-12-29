@@ -25,6 +25,18 @@ function tagsAttr(p) {
   return Array.isArray(p.tags) ? p.tags.join(' ') : '';
 }
 
+function authorsHtml(authors) {
+  const escaped = String(authors || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+  return escaped.replace(/Olawale (Elijah )?Salaudeen\*?/g, '<strong class="pub-self">$&</strong>');
+}
+
+function endPunct(text) {
+  return /[.?!]$/.test(String(text || '').trim()) ? '' : '.';
+}
+
 function linkLabel(label, p) {
   if (label.toLowerCase() === 'paper' && String(p.venue || '').toLowerCase().includes('workshop')) {
     return 'workshop paper';
@@ -40,7 +52,7 @@ function linkLabel(label, p) {
     <button type="button" class="pub-filter-chip" data-filter="measurement">Evaluation</button>
     <button type="button" class="pub-filter-chip" data-filter="applications">AI &amp; Society</button>
   </div>
-  <input type="search" id="pub-search-input" class="pub-search-input" placeholder="Search title, author, venue&hellip;" aria-label="Search publications" autocomplete="off">
+  <input type="search" id="pub-search-input" class="pub-search-input" placeholder="Search title, author, venue&hellip;" aria-label="Search papers" autocomplete="off">
 </div>
 
 <div class="pub-list">
@@ -49,18 +61,11 @@ function linkLabel(label, p) {
   <h2 class="pub-year">Preprints</h2>
   <% for (const p of preprints) { bibIdx++; %>
   <div class="pub-entry<%= p.featured ? ' pub-featured' : '' %>" id="<%= p.id %>" data-tags="<%= tagsAttr(p) %>">
-    <div class="pub-title"><%= p.title %></div>
-    <div class="pub-authors">
-      <%= p.authors %><% if (p.author_note) { %> <span class="pub-author-note">(<%= p.author_note %>)</span><% } %>
+    <div class="pub-cite">
+      <span class="pub-title"><%= p.title %><%= endPunct(p.title) %></span>
+      <span class="pub-authors"><%= authorsHtml(p.authors) %><% if (p.author_note) { %> <span class="pub-author-note">(<%= p.author_note %>)</span><% } %>.</span>
+      <% if (p.venue || p.note || p.venue_suffix) { %><span class="pub-venue"><strong><%= p.venue %></strong><% if (p.note) { %><% const noteLower = p.note.toLowerCase(); const isAward = !noteLower.startsWith('preliminary') && !noteLower.startsWith('extended') && !noteLower.startsWith('abstract') && !noteLower.includes('review') && !noteLower.includes('to appear'); %><% if (isAward) { %> <span class="pub-note">(<%= p.note %>)</span><% } else { %>, <span class="pub-note-info"><%= p.note %></span><% } %><% } %><% if (p.venue_suffix) { %> <strong><%= p.venue_suffix %></strong><% } %>.</span><% } %>
     </div>
-    <% if (p.venue || p.note || p.venue_suffix) { %>
-    <div class="pub-venue">
-      <strong><%= p.venue %></strong><% if (p.note) { %>
-        <% const noteLower = p.note.toLowerCase(); const isAward = !noteLower.startsWith('preliminary') && !noteLower.startsWith('extended') && !noteLower.startsWith('abstract') && !noteLower.includes('review') && !noteLower.includes('to appear'); %>
-        <span class="<%= isAward ? 'pub-note' : 'pub-note-info' %>"><%= p.note %></span>
-      <% } %><% if (p.venue_suffix) { %> <strong><%= p.venue_suffix %></strong><% } %>
-    </div>
-    <% } %>
     <div class="pub-links">
     <% if (p.links && typeof p.links === 'object') {
       const linkEntries = Object.entries(p.links).filter(([k, v]) => v && v !== '#');
@@ -84,18 +89,11 @@ function linkLabel(label, p) {
   <h2 class="pub-year" data-year="<%= year %>"><%= year %></h2>
   <% for (const p of byYear[year]) { bibIdx++; %>
   <div class="pub-entry<%= p.featured ? ' pub-featured' : '' %>" id="<%= p.id %>" data-tags="<%= tagsAttr(p) %>">
-    <div class="pub-title"><%= p.title %></div>
-    <div class="pub-authors">
-      <%= p.authors %><% if (p.author_note) { %> <span class="pub-author-note">(<%= p.author_note %>)</span><% } %>
+    <div class="pub-cite">
+      <span class="pub-title"><%= p.title %><%= endPunct(p.title) %></span>
+      <span class="pub-authors"><%= authorsHtml(p.authors) %><% if (p.author_note) { %> <span class="pub-author-note">(<%= p.author_note %>)</span><% } %>.</span>
+      <% if (p.venue || p.note || p.venue_suffix) { %><span class="pub-venue"><strong><%= p.venue %></strong><% if (p.note) { %><% const noteLower = p.note.toLowerCase(); const isAward = !noteLower.startsWith('preliminary') && !noteLower.startsWith('extended') && !noteLower.startsWith('abstract') && !noteLower.includes('review') && !noteLower.includes('to appear'); %><% if (isAward) { %> <span class="pub-note">(<%= p.note %>)</span><% } else { %>, <span class="pub-note-info"><%= p.note %></span><% } %><% } %><% if (p.venue_suffix) { %> <strong><%= p.venue_suffix %></strong><% } %>.</span><% } %>
     </div>
-    <% if (p.venue || p.note || p.venue_suffix) { %>
-    <div class="pub-venue">
-      <strong><%= p.venue %></strong><% if (p.note) { %>
-        <% const noteLower = p.note.toLowerCase(); const isAward = !noteLower.startsWith('preliminary') && !noteLower.startsWith('extended') && !noteLower.startsWith('abstract') && !noteLower.includes('review') && !noteLower.includes('to appear'); %>
-        <span class="<%= isAward ? 'pub-note' : 'pub-note-info' %>"><%= p.note %></span>
-      <% } %><% if (p.venue_suffix) { %> <strong><%= p.venue_suffix %></strong><% } %>
-    </div>
-    <% } %>
     <div class="pub-links">
     <% if (p.links && typeof p.links === 'object') {
       const linkEntries = Object.entries(p.links).filter(([k, v]) => v && v !== '#');

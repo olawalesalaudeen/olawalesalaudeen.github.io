@@ -94,7 +94,6 @@ Olawale (Wale) Salaudeen is an incoming Assistant Professor at the [University o
 
 ```{=html}
 <div class="banner-row banner-row--paired">
-  <span class="banner-bell" aria-hidden="true"><iconify-icon inline icon="bi:bell-fill"></iconify-icon></span>
   <div class="recruit-banner">
     <p>I am recruiting PhD students and postdocs for Fall 2027 at UIUC! PhD applicants: apply through <a href="https://ece.illinois.edu/">ECE</a> by 01/15 (the CS deadline has passed).</p>
     <p><a href="group.html" class="recruit-secondary">See the lab page for more details →</a></p>
@@ -102,7 +101,6 @@ Olawale (Wale) Salaudeen is an incoming Assistant Professor at the [University o
   <div class="project-banner">
     <p>Check out the <a href="https://aiconstructlexis.github.io/">AI Construct Lexis</a> demo: mapping claimed AI constructs, measurement instruments, and related behaviors/tasks (<strong>NeurIPS 2026</strong>).</p>
   </div>
-  <span class="banner-bell" aria-hidden="true"><iconify-icon inline icon="bi:bell-fill"></iconify-icon></span>
 </div>
 
 <p class="banner-news-link"><a href="#selected-recent-news">See more news ↓</a></p>
@@ -123,10 +121,10 @@ I'm especially excited about:
   <div class="area">
     <div class="area-title">Algorithms for improved generalization in AI <em>(incl. causality and compositionality via pre-/post-training)</em></div>
     <ul class="area-pubs">
-      <li><a href="https://arxiv.org/abs/2504.00186" target="_blank" rel="noopener">Are Domain Generalization Benchmarks with Accuracy on the Line Misspecified?</a> <em>TMLR 2025</em> <span class="pub-award">J2C</span> <em>+ ICLR 2026 Journal Track</em></li>
-      <li><a href="https://arxiv.org/abs/2510.24884" target="_blank" rel="noopener">Aggregation Hides OOD Generalization Failures from Spurious Correlations.</a> <em>NeurIPS 2025</em> <span class="pub-award">Spotlight</span></li>
+      <li><a href="https://arxiv.org/abs/2504.00186" target="_blank" rel="noopener">Are Domain Generalization Benchmarks with Accuracy on the Line Misspecified?</a> <em>TMLR 2025</em> <span class="pub-award">(J2C)</span> <em>+ ICLR 2026 Journal Track</em></li>
+      <li><a href="https://arxiv.org/abs/2510.24884" target="_blank" rel="noopener">Aggregation Hides OOD Generalization Failures from Spurious Correlations.</a> <em>NeurIPS 2025</em> <span class="pub-award">(Spotlight)</span></li>
       <li><a href="https://arxiv.org/abs/2403.07442" target="_blank" rel="noopener">Proxy Methods for Domain Adaptation.</a> <em>AISTATS 2024</em></li>
-      <li><a href="https://openreview.net/forum?id=LbFK9pUlA5" target="_blank" rel="noopener">On Domain Generalization Datasets as Proxy Benchmarks for Causal Representation Learning.</a> <em>NeurIPS 2024 CRL Workshop</em> <span class="pub-award">Oral</span></li>
+      <li><a href="https://openreview.net/forum?id=LbFK9pUlA5" target="_blank" rel="noopener">On Domain Generalization Datasets as Proxy Benchmarks for Causal Representation Learning.</a> <em>NeurIPS 2024 CRL Workshop</em> <span class="pub-award">(Oral)</span></li>
     </ul>
     <p class="area-more"><a href="publications.html?area=generalization">All generalization papers →</a></p>
     <details class="area-summary">
@@ -141,7 +139,7 @@ I'm especially excited about:
     <ul class="area-pubs">
       <li><a href="https://aiconstructlexis.github.io/" target="_blank" rel="noopener">AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation.</a> <em>NeurIPS 2026</em></li>
       <li><a href="https://arxiv.org/abs/2505.10573" target="_blank" rel="noopener">Measurement to Meaning: A Validity-Centered Framework for AI Evaluation.</a> <em>In Review</em></li>
-      <li><a href="https://openreview.net/forum?id=8yg3XadfIZ" target="_blank" rel="noopener">On Evaluating Methods vs. Evaluating Models.</a> <em>NeurIPS 2025 LLM-Eval Workshop</em> <span class="pub-award">Best Paper</span></li>
+      <li><a href="https://openreview.net/forum?id=8yg3XadfIZ" target="_blank" rel="noopener">On Evaluating Methods vs. Evaluating Models.</a> <em>NeurIPS 2025 LLM-Eval Workshop</em> <span class="pub-award">(Best Paper)</span></li>
     </ul>
     <p class="area-more"><a href="publications.html?area=evaluation">All evaluation papers →</a></p>
     <details class="area-summary">
@@ -169,7 +167,16 @@ I'm especially excited about:
 </div>
 ```
 
-[See all publications →](publications.qmd){.section-link}
+[See all papers →](publications.qmd){.section-link}
+
+:::
+
+::: {.home-section}
+
+## Selected Recent News {#selected-recent-news}
+
+:::{#news-feed}
+:::
 
 :::
 
@@ -367,17 +374,10 @@ I'm especially excited about:
 </script>
 ```
 
+::: {.experience-note}
 My research has been generously supported by several fellowships. As a postdoc, I was an AI Center Fellow in Residence at [Schmidt Sciences](https://www.schmidtsciences.org/) and a Postdoctoral Scholar at the [Eric and Wendy Schmidt Center](https://www.ericandwendyschmidtcenter.org/) at the Broad Institute. During my Ph.D., I was supported as an Alfred P. Sloan Scholar and by a [Beckman Institute Graduate Fellowship](https://beckman.illinois.edu/about/news/article/2020/05/08/seven-named-2020-beckman-institute-graduate-fellows), a [GEM Associate Fellowship](https://www.gemfellowship.org/gem-fellowship-program), and an [NSF Miniature Brain Machinery Traineeship](https://minibrain.beckman.illinois.edu/).
 
 I have also been recognized as an NYU [Tandon Faculty First-Look Fellow](https://engineering.nyu.edu/about/diversity-inclusion/tandon-faculty-first-look) and a Georgia Tech [FOCUS Fellow](https://focus.gatech.edu/).
-
-:::
-
-::: {.home-section}
-
-## Selected Recent News {#selected-recent-news}
-
-:::{#news-feed}
 :::
 
 :::

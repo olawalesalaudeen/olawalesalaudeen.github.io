@@ -18,7 +18,7 @@ website:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Publications"
+      - text: "Papers"
         href: publications.qmd
       - text: "Talks"
         href: talks.qmd
@@ -39,7 +39,7 @@ website:
         aria-label: LinkedIn
   page-footer:
     center: |
-      &copy; 2026 Olawale Salaudeen &middot; Built with [Quarto](https://quarto.org)
+      &copy; 2026 Olawale (Wale) Salaudeen &middot; Built with [Quarto](https://quarto.org)
     background: light
 
 format:
@@ -49,7 +49,7 @@ format:
       dark: [darkly, assets/css/custom-dark.scss]
     fontsize: "1rem"
     linestretch: 1.6
-    mainfont: "Inter, system-ui, -apple-system, sans-serif"
+    mainfont: "Georgia, 'Times New Roman', serif"
     toc: false
     anchor-sections: false
     smooth-scroll: true
