@@ -53,7 +53,7 @@ Our research centers on a fundamental question: how can we understand, predict, 
 
 ::: {.recruit-banner}
 
-I am recruiting PhD students and postdocs for Fall 2027 at UIUC! PhD applicants: apply through [ECE](https://ece.illinois.edu/) by 01/15 (the CS deadline has passed).
+I am recruiting PhD students and postdocs for Fall 2027 at UIUC ECE/CS! PhD applicants: apply through [ECE](https://ece.illinois.edu/) by 01/15.
 
 :::
 
