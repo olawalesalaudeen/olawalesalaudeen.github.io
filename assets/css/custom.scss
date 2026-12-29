@@ -1,11 +1,9 @@
 /*-- scss:defaults --*/
 
 // Typography
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap');
-
 $font-family-sans-serif: Georgia, 'Times New Roman', serif;
 $headings-font-family: Georgia, 'Times New Roman', serif;
-$font-family-monospace: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+$font-family-monospace: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
 // Colors — Newsprint palette (cream paper + warm ink + Illinois accents)
 $paper: #ffffff; // white page background
@@ -3181,7 +3179,9 @@ pre code {
 .talk-title { color: $accent-warm-deep !important; }
 
 .pub-list .pub-entry .pub-note,
-.research-areas .pub-award { color: $accent-warm-deep !important; }
+.research-areas .pub-award { color: $accent-warm-deep !important; font-weight: 700; }
+
+.group-member-name { font-size: 1rem !important; }
 
 .pub-filter-chip,
 .pub-search-input,

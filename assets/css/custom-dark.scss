@@ -1,10 +1,8 @@
 /*-- scss:defaults --*/
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap');
-
 $font-family-sans-serif: Georgia, 'Times New Roman', serif;
 $headings-font-family: Georgia, 'Times New Roman', serif;
-$font-family-monospace: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+$font-family-monospace: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 $content-max-width: 1200px;
 
 $body-bg: #201d1b;          // warm dark (a hair lighter than stone-900 for less harshness)
@@ -1308,7 +1306,9 @@ a {
 .talk-title { color: #ff5f05 !important; }
 
 .pub-list .pub-entry .pub-note,
-.research-areas .pub-award { color: #ff5f05 !important; }
+.research-areas .pub-award { color: #ff5f05 !important; font-weight: 700; }
+
+.group-member-name { font-size: 1rem !important; }
 
 .pub-filter-chip,
 .pub-search-input,
